@@ -61,12 +61,15 @@ pronta para uso, com coleta automatizada, tratamento técnico e organização em
 
 ## Nossa arquitetura de dados
 
-O **Apache Airflow** extrai os dados dos sistemas. No data warehouse, o **dbt** transforma esses dados
-em camadas: o dado bruto (raw) é tratado (bronze), as bases são integradas (silver) e o resultado é
-qualificado (gold). Do data warehouse, os dados seguem para a ciência de dados, os painéis, a governança e
-os dados abertos. Tudo isso roda na **Astronomer**. Clique na imagem para ver em tamanho cheio.
+Os dados saem das **fontes** (sistemas internos, APIs, bancos de dados, arquivos e eventos). Na
+**ingestão**, o **Airflow** e jobs Python/SQL extraem esses dados e entregam no **lakehouse**, que usa o
+**MinIO** como object storage e o **Apache Iceberg** como formato de tabela. Lá, os dados se organizam
+na arquitetura medalhão: raw, bronze, silver e gold. O **Trino** faz o processamento e a consulta sobre as
+tabelas Iceberg, e os dados chegam ao **consumo** em aplicações de IA (RAG) e em BI. O **OpenMetadata** e
+o **Polaris + PostgreSQL** cuidam do catálogo e da governança. O Airflow e a governança estão em todas as
+etapas. Clique na imagem para ver em tamanho cheio.
 
-[![Arquitetura de dados do Gov Hub, dentro de uma moldura que indica o ambiente Astronomer. À esquerda, na extração, os sistemas e bases de dados alimentam o Apache Airflow, que carrega os dados no data warehouse. No data warehouse, as tabelas Raw, Bronze, Silver e Gold ficam em sequência, e o dbt faz as transformações entre elas: tratamento (Raw para Bronze), integração das bases (Bronze para Silver) e qualificação (Silver para Gold). À direita, o data warehouse alimenta o consumo: ciência de dados e machine learning (Haystack), business intelligence (Apache Superset), governança de dados (OpenMetadata) e dados abertos (CKAN).](../../assets/diagramas/arquitetura-de-dados.png?v=2)](../../assets/diagramas/arquitetura-de-dados.png?v=2)
+[![Arquitetura de dados do Gov Hub. Na linha de cima, da esquerda para a direita: origem (fontes: sistemas internos, APIs, bancos de dados, arquivos e eventos); ingestão (Airflow, com DAGs que orquestram ingestão, cargas, validações e transformações, e jobs Python/SQL, que extraem de APIs, bancos e arquivos e agendam e monitoram pipelines); lakehouse, com MinIO como object storage e Apache Iceberg como formato de tabela, e as camadas raw (dados originais em arquivos), bronze (dados ingeridos e padronização mínima), silver (limpeza, tipagem, conformidade e integração) e gold (métricas, visões de negócio e produtos analíticos); processamento e consulta (Trino: SQL interativo, consulta distribuída, exploração e federação sobre tabelas Iceberg); e consumo (RAG, para aplicações de IA, e BI, com dashboards, análises e exploração de dados). Embaixo, catálogo e governança: OpenMetadata (catálogo, descoberta, glossário, lineage, qualidade e owners) e Polaris + PostgreSQL (catálogo Iceberg, com o PostgreSQL via JDBC para persistência do catálogo). O catálogo se liga à ingestão (lineage dos pipelines), ao lakehouse (catálogo Iceberg e ponteiro do snapshot atual) e ao processamento (metadados técnicos e descoberta; resolução de tabelas, leitura e escrita). Em todas as etapas: Airflow, que orquestra ingestão e transformações, e governança, com acesso via catálogo, rastreabilidade e padronização.](../../assets/diagramas/arquitetura-de-dados.png?v=3)](../../assets/diagramas/arquitetura-de-dados.png?v=3)
 
 ## Nossas três frentes
 

@@ -157,114 +157,165 @@ svg.arrows text { font-family: var(--font); font-size: 11.5px; font-weight: 600;
 
 </style>
 <style>
-  /* Mais estreito e com letras maiores: a figura é lida dentro da coluna da trilha (~750px). */
-  .diagram { width: 1240px; padding: 24px 20px 20px; }
+  /* Letras maiores: a figura é lida dentro da coluna da trilha (~750px) e abre em tamanho cheio no clique. */
+  .diagram { width: 1560px; padding: 24px 20px 20px; }
   .title { font-size: 36px; }
   .subtitle { font-size: 19px; }
-  .pill { font-size: 15px; padding: 7px 18px; top: -18px; }
-  .node h3 { font-size: 21px; }
-  .tag { font-size: 15px; padding: 4px 12px; margin-top: 10px; }
+  .pill { font-size: 14px; padding: 7px 16px; top: -18px; }
+  .node h3 { font-size: 20px; }
+  .node p { font-size: 14px; line-height: 1.4; }
+  .tag { font-size: 14px; padding: 4px 12px; }
+  .zone { padding: 40px 18px 18px; }
+  .zone-sub { margin: 0 0 14px; font-size: 14px; font-weight: 700; color: var(--purple-700); }
   .legend { font-size: 15px; gap: 28px; flex-wrap: wrap; }
-  .legend .item b { font-size: 15.5px; }
+  .legend .item b { font-size: 15px; }
 
-  /* moldura da Astronomer, como na figura original */
-  .astro { position: relative; border: 2.5px dashed var(--purple-tint-3); border-radius: 22px; padding: 46px 22px 22px; }
-  .astro-rotulo { position: absolute; top: -15px; right: 26px; background: #fff; padding: 2px 12px; font-size: 16px; font-weight: 800;
-    letter-spacing: .16em; color: var(--dark-navy); }
+  /* linha de cima: origem → ingestão → lakehouse ↔ processamento → consumo */
+  .fluxo { display: grid; grid-template-columns: 176px 220px minmax(0,1fr) 252px 190px; column-gap: 40px; align-items: stretch; }
+  .col-stack { display: grid; gap: 16px; align-content: start; }
 
-  .cols { display: grid; grid-template-columns: 180px 1fr 270px; gap: 38px; align-items: start; }
-  .col-stack { display: grid; gap: 20px; align-content: start; }
-  .extracao .col-stack { gap: 56px; }
+  /* sistemas e bases: três discos */
+  .bases { display: flex; gap: 8px; margin-top: 12px; }
+  .bases i { width: 30px; height: 36px; border: 2.5px solid var(--primary-purple); border-radius: 50% / 9px; background: #fff; }
 
-  /* sistemas e bases: três discos, como no original */
-  .bases { display: flex; justify-content: center; gap: 10px; margin-top: 12px; }
-  .bases i { width: 40px; height: 48px; border: 2.5px solid var(--primary-purple); border-radius: 50% / 11px; background: #fff; }
+  /* lakehouse: camadas como cilindros, do branco ao roxo cheio */
+  .camadas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 16px; }
+  .camada { display: grid; justify-items: center; text-align: center; gap: 10px; position: relative; }
+  .camada + .camada::before { content: ""; position: absolute; left: -19px; top: 44px; border: 6px solid transparent; border-left: 10px solid var(--dark-navy); }
+  .cyl { width: 98px; height: 92px; display: grid; place-items: center; border: 2.5px solid var(--primary-purple); border-radius: 50% / 18px;
+    font-size: 19px; font-weight: 700; color: var(--text-strong); padding-top: 8px; }
+  .cyl--raw { background: #fff; }
+  .cyl--bronze { background: var(--purple-tint-2); }
+  .cyl--silver { background: var(--purple-tint-3); }
+  .cyl--gold { background: var(--primary-purple); color: #fff; }
+  .camada p { margin: 0; font-size: 14px; line-height: 1.4; color: var(--text-muted); }
+  .faixa { margin-top: 18px; text-align: center; font-size: 14px; font-weight: 700; color: var(--purple-700); background: var(--border-soft); border-radius: 999px; padding: 7px 14px; }
 
-  /* data warehouse: cilindros em linha e o dbt embaixo */
-  .dw-grid { display: grid; grid-template-columns: repeat(8, 1fr); row-gap: 70px; }
-  .cyl { grid-row: 1; justify-self: center; width: 132px; height: 112px; display: grid; place-items: center; text-align: center;
-    border: 2.5px solid var(--primary-purple); border-radius: 50% / 22px; font-size: 21px; font-weight: 700; line-height: 1.2;
-    color: var(--text-strong); padding-top: 10px; }
-  .cyl--raw { grid-column: 1 / 3; background: #fff; }
-  .cyl--bronze { grid-column: 3 / 5; background: var(--purple-tint-2); }
-  .cyl--silver { grid-column: 5 / 7; background: var(--purple-tint-3); }
-  .cyl--gold { grid-column: 7 / 9; background: var(--primary-purple); color: #fff; }
-  .proc { grid-row: 2; justify-self: center; align-self: center; width: 128px; text-align: center; padding: 12px 6px; }
-  .proc h3 { font-size: 18px; }
-  #consumo .col-stack { gap: 14px; }
-  #consumo .node { padding: 12px 16px; }
-  #consumo .node h3 { font-size: 19px; }
-  #consumo .tag { margin-top: 6px; }
-  .proc--1 { grid-column: 2 / 4; }
-  .proc--2 { grid-column: 4 / 6; }
-  .proc--3 { grid-column: 6 / 8; }
-  .dbt { grid-row: 3; grid-column: 1 / 9; justify-self: end; margin-top: -40px; font-size: 15px; font-weight: 800; color: var(--purple-700); }
+  /* ligações do catálogo com as etapas de cima */
+  .ligacoes { display: grid; grid-template-columns: 176px 220px minmax(0,1fr) 252px 190px; column-gap: 40px; height: 92px; }
+  .lig { position: relative; }
+  .lig::before { content: ""; position: absolute; left: 50%; top: 10px; bottom: 0; border-left: 2px dashed var(--primary-purple); }
+  .lig::after { content: ""; position: absolute; left: calc(50% - 6px); top: 0; border: 6px solid transparent; border-bottom: 10px solid var(--primary-purple); border-top: 0; }
+  .lig span { position: absolute; left: calc(50% + 12px); top: 24px; width: 190px; font-size: 13.5px; font-weight: 600; line-height: 1.3; color: var(--purple-700); }
+  .lig--a { grid-column: 2; }
+  .lig--b { grid-column: 3; }
+  .lig--c { grid-column: 4; }
+  .lig--c::before, .lig--c::after { left: 24%; }
+  .lig--c::after { left: calc(24% - 6px); }
+  .lig--c span { left: calc(24% + 12px); }
+
+  /* catálogo e governança */
+  .catalogo-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 20px; }
+  .polaris { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+  .polaris .lado { border-left: 2px solid var(--border-soft); padding-left: 16px; font-size: 14px; color: var(--text-muted); line-height: 1.4; margin-top: 4px; }
+  .armazena { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .armazena .note { font-size: 14px; line-height: 1.4; }
+
+  /* em todas as etapas */
+  .todas { margin-top: 34px; }
+  .todas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 </style>
 </head>
 <body>
 <div class="diagram">
   <h1 class="title">Arquitetura de dados do Gov Hub</h1>
-  <p class="subtitle">Dos sistemas do governo à informação pronta para uso</p>
+  <p class="subtitle">Das fontes de dados ao consumo, com catálogo e governança em todas as etapas</p>
 
   <div class="canvas">
-    <div class="astro">
-      <span class="astro-rotulo">ASTRONOMER</span>
-      <div class="cols">
-        <section class="zone extracao">
-          <span class="pill">Extração</span>
-          <div class="col-stack">
-            <div class="node node--fill" id="airflow"><h3>Apache Airflow</h3></div>
-            <div class="node" id="fontes"><h3>Sistemas e bases de dados</h3><div class="bases"><i></i><i></i><i></i></div></div>
-          </div>
-        </section>
+    <div class="fluxo">
+      <section class="zone zone--plain" id="z-origem">
+        <span class="pill pill--navy">Origem</span>
+        <p class="zone-sub">Entrada de dados</p>
+        <div class="node"><h3>Fontes</h3><p>Sistemas internos, APIs, bancos de dados, arquivos e eventos</p><div class="bases"><i></i><i></i><i></i></div></div>
+      </section>
 
-        <section class="zone zone--plain" id="dw">
-          <span class="pill">Data warehouse</span>
-          <div class="dw-grid">
-            <div class="cyl cyl--raw" id="raw">Tabelas<br>Raw</div>
-            <div class="cyl cyl--bronze" id="bronze">Tabelas<br>Bronze</div>
-            <div class="cyl cyl--silver" id="silver">Tabelas<br>Silver</div>
-            <div class="cyl cyl--gold" id="gold">Tabelas<br>Gold</div>
-            <div class="node proc proc--1" id="trat"><h3>Tratamento</h3></div>
-            <div class="node proc proc--2" id="integ"><h3>Integração das bases</h3></div>
-            <div class="node proc proc--3" id="qual"><h3>Qualificação</h3></div>
-            <div class="dbt">transformações com dbt</div>
-          </div>
-        </section>
+      <section class="zone" id="z-ingestao">
+        <span class="pill pill--pink">Ingestão</span>
+        <p class="zone-sub">Extrai e entrega no lakehouse</p>
+        <div class="col-stack">
+          <div class="node node--fill"><h3>Airflow</h3><p>DAGs orquestram ingestão, cargas, validações e transformações</p></div>
+          <div class="node node--legacy"><h3>Jobs Python / SQL</h3><p>Extrai de APIs, bancos e arquivos; agenda e monitora pipelines</p></div>
+        </div>
+      </section>
 
-        <section class="zone" id="consumo">
-          <span class="pill">Consumo</span>
-          <div class="col-stack">
-            <div class="node node--out" id="ml"><h3>Ciência de dados / Machine Learning</h3><span class="tag">Haystack</span></div>
-            <div class="node node--out" id="bi"><h3>Business Intelligence</h3><span class="tag">Apache Superset</span></div>
-            <div class="node node--out" id="gov"><h3>Governança de dados</h3><span class="tag">OpenMetadata</span></div>
-            <div class="node node--out" id="ckan"><h3>Dados abertos</h3><span class="tag">CKAN</span></div>
-          </div>
-        </section>
-      </div>
+      <section class="zone zone--plain" id="z-lake">
+        <span class="pill">Lakehouse</span>
+        <p class="zone-sub">Armazena, organiza e disponibiliza</p>
+        <span class="tag" style="margin-top:0">MinIO como object storage + Apache Iceberg como formato de tabela</span>
+        <div class="camadas">
+          <div class="camada"><div class="cyl cyl--raw">raw</div><p>dados originais em arquivos</p></div>
+          <div class="camada"><div class="cyl cyl--bronze">bronze</div><p>dados ingeridos e padronização mínima</p></div>
+          <div class="camada"><div class="cyl cyl--silver">silver</div><p>limpeza, tipagem, conformidade e integração</p></div>
+          <div class="camada"><div class="cyl cyl--gold">gold</div><p>métricas, visões de negócio e produtos analíticos</p></div>
+        </div>
+        <div class="faixa">Arquitetura medalhão: raw, bronze, silver e gold</div>
+      </section>
+
+      <section class="zone" id="z-proc">
+        <span class="pill pill--navy">Processamento e consulta</span>
+        <p class="zone-sub">Lê, escreve, transforma e consulta</p>
+        <div class="col-stack">
+          <div class="node"><h3>Trino</h3><p>SQL interativo, consulta distribuída, exploração e federação</p></div>
+          <div class="note note--plain"><strong>Processamento e consulta</strong> sobre tabelas Iceberg</div>
+        </div>
+      </section>
+
+      <section class="zone" id="z-consumo">
+        <span class="pill pill--magenta">Consumo</span>
+        <p class="zone-sub">Entrega valor</p>
+        <div class="col-stack">
+          <div class="node node--out"><h3>RAG</h3><p>Consumo inteligente dos dados para aplicações de IA</p></div>
+          <div class="node node--out"><h3>BI</h3><p>Dashboards, análises e exploração de dados</p></div>
+        </div>
+      </section>
     </div>
+
+    <div class="ligacoes">
+      <div class="lig lig--a"><span>lineage dos pipelines</span></div>
+      <div class="lig lig--b"><span>catálogo Iceberg e ponteiro do snapshot atual</span></div>
+      <div class="lig lig--c"><span>metadados técnicos e descoberta; resolução de tabelas, leitura e escrita</span></div>
+    </div>
+
+    <section class="zone zone--dashed">
+      <span class="pill">Catálogo e governança</span>
+      <div class="catalogo-grid">
+        <div class="node"><h3>OpenMetadata</h3><p>catálogo, descoberta, glossário, lineage, qualidade e owners</p></div>
+        <div class="node">
+          <div class="polaris">
+            <div><h3>Polaris + PostgreSQL</h3><p>catálogo Iceberg; PostgreSQL via JDBC para persistência do catálogo</p></div>
+            <div class="lado">Namespaces, tabelas, ponteiro do metadata atual e governança do catálogo</div>
+          </div>
+        </div>
+      </div>
+      <div class="armazena">
+        <div class="note note--plain"><strong>Dados e arquivos de metadados do Iceberg no MinIO</strong> (tabelas, snapshots, manifests e estatísticas)</div>
+        <div class="note note--plain"><strong>PostgreSQL persiste o catálogo do Polaris</strong> (metadados do catálogo, namespaces, definições e controle do snapshot atual)</div>
+      </div>
+    </section>
+
+    <section class="zone zone--plain todas">
+      <span class="pill pill--navy">Em todas as etapas</span>
+      <div class="todas-grid">
+        <div class="node node--fill"><h3>Airflow</h3><p>orquestra ingestão e transformações</p></div>
+        <div class="node node--fill"><h3>Governança</h3><p>acesso via catálogo, rastreabilidade e padronização</p></div>
+      </div>
+    </section>
 
     <script type="application/json" id="arrows">
     [
-      {"from":"fontes","to":"airflow","type":"data","fromSide":"top","toSide":"bottom"},
-      {"from":"airflow","to":"raw","type":"exec","fromSide":"right","toSide":"left"},
-      {"from":"raw","to":"trat","type":"flow","fromSide":"bottom","toSide":"top"},
-      {"from":"trat","to":"bronze","type":"flow","fromSide":"right","toSide":"bottom"},
-      {"from":"bronze","to":"integ","type":"flow","fromSide":"bottom","toSide":"top"},
-      {"from":"integ","to":"silver","type":"flow","fromSide":"right","toSide":"bottom"},
-      {"from":"silver","to":"qual","type":"flow","fromSide":"bottom","toSide":"top"},
-      {"from":"qual","to":"gold","type":"flow","fromSide":"right","toSide":"bottom"},
-      {"from":"dw","to":"consumo","type":"flow","fromSide":"right","toSide":"left"}
+      {"from":"z-origem","to":"z-ingestao","type":"exec","fromSide":"right","toSide":"left"},
+      {"from":"z-ingestao","to":"z-lake","type":"exec","fromSide":"right","toSide":"left"},
+      {"from":"z-lake","to":"z-proc","type":"exec","fromSide":"right","toSide":"left","both":true},
+      {"from":"z-proc","to":"z-consumo","type":"exec","fromSide":"right","toSide":"left"}
     ]
     </script>
   </div>
 
   <div class="legend">
     <span class="legend-title">LEGENDA</span>
-    <div class="item"><span class="sample sample--data"></span><b>Extração dos dados</b></div>
-    <div class="item"><span class="sample"></span><b>Carga pelo Airflow</b></div>
-    <div class="item"><span class="sample sample--flow"></span><b>Transformação e consumo</b></div>
-    <div class="item"><span class="swatch"></span><span class="swatch swatch--out"></span><span class="swatch" style="background:var(--purple-tint-3)"></span><span class="swatch swatch--fill"></span><b>Raw → Bronze → Silver → Gold</b></div>
+    <div class="item"><span class="sample"></span><b>Fluxo dos dados</b></div>
+    <div class="item"><span class="sample sample--meta"></span><b>Ligação com o catálogo</b></div>
+    <div class="item"><span class="swatch"></span><span class="swatch swatch--out"></span><span class="swatch" style="background:var(--purple-tint-3)"></span><span class="swatch swatch--fill"></span><b>raw → bronze → silver → gold</b></div>
   </div>
 </div>
 <script>
@@ -306,7 +357,7 @@ svg.arrows text { font-family: var(--font); font-size: 11.5px; font-weight: 600;
     svg.setAttribute('class', 'arrows');
     svg.innerHTML = '<defs>' + TYPES.map(t =>
       '<marker id="m-' + t + '" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">' +
-      '<path d="M0,0 L9,4.5 L0,9 z"/></marker>').join('') + '</defs>';
+      '<path d="M0,0 L9,4.5 L0,9 z"/></marker>' + '<marker id="s-' + t + '" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 z"/></marker>').join('') + '</defs>';
 
     JSON.parse(def.textContent).forEach(a => {
       const A = box(a.from, root), B = box(a.to, root);
@@ -353,6 +404,7 @@ svg.arrows text { font-family: var(--font); font-size: 11.5px; font-weight: 600;
       p.setAttribute('d', d);
       p.setAttribute('class', 'a a-' + type);
       p.setAttribute('marker-end', 'url(#m-' + type + ')');
+      if (a.both) p.setAttribute('marker-start', 'url(#s-' + type + ')');
       svg.appendChild(p);
       if (a.label) {
         const t = document.createElementNS(NS, 'text');
