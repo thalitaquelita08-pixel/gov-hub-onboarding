@@ -12,13 +12,13 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 - [Assistir ao vídeo de onboarding](../onboarding/video-de-onboarding.md) — *Tutorial* · **Essencial**
 
 ### Nível 2 · Ferramentas e acessos
-*Notion e a página de equipe, Drive, GitHub, Figma, Telegram, agenda coletiva, grade horária e o ambiente de desenvolvimento.*
+*Notion e a página de equipe, Drive, GitHub, Figma, os tópicos do Telegram e a sua apresentação, agenda coletiva, grade horária e o ambiente de desenvolvimento.*
 - [Navegar no Notion](../onboarding/acesso-ao-notion.md) — *Guia* · **Essencial**
 - [Preencher o seu perfil na página de equipe](../onboarding/perfil-na-pagina-de-equipe.md) — *Guia* · **Essencial**
 - [Navegar no Drive](../onboarding/acesso-ao-drive.md) — *Guia* · **Essencial**
 - [Navegar no GitHub](../onboarding/acesso-ao-github.md) — *Guia* · **Essencial**
 - [Navegar no Figma](../onboarding/acesso-ao-figma.md) — *Guia* · Apoio
-- [Entrar no grupo do Telegram](../onboarding/entrar-no-telegram.md) — *Guia* · **Essencial**
+- [Conhecer os tópicos do Telegram e se apresentar](../onboarding/entrar-no-telegram.md) — *Guia* · **Essencial**
 - [Entrar na agenda coletiva do Google](../onboarding/agenda-coletiva.md) — *Guia* · **Essencial**
 - [Preencher a planilha de grade horária](../onboarding/grade-horaria.md) — *Guia* · **Essencial**
 - [Configurar o ambiente de desenvolvimento](../onboarding/ambiente-de-desenvolvimento.md) — *Tutorial* · Apoio
@@ -49,8 +49,6 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 - [Entender as responsabilidades do seu time](../onboarding/responsabilidades-do-time.md) — *Guia* · **Essencial**
 
 ### Nível 8 · Como a gente trabalha
-*Os tópicos do Telegram, a sua apresentação à equipe, as reuniões e os relatórios.*
-- [Seguir o Geral e os tópicos do seu time e do seu projeto](../onboarding/topicos-do-telegram.md) — *Referência* · **Essencial**
-- [Se apresentar no tópico Geral](../onboarding/se-apresentar.md) — *Guia* · **Essencial**
+*As reuniões e os relatórios da equipe.*
 - [Participar do seu primeiro alinhamento semanal](../onboarding/ritmo-e-alinhamento-semanal.md) — *Explicação* · **Capstone**
 

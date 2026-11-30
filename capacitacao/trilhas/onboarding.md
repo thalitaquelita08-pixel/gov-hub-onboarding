@@ -22,14 +22,14 @@ O que é esta trilha, para que ela serve e como funciona.
 
 ## Nível 2 · Ferramentas e acessos
 Etapa: Ferramentas · Ícone: wrench
-Notion e a página de equipe, Drive, GitHub, Figma, Telegram, agenda coletiva, grade horária e o ambiente de desenvolvimento.
+Notion e a página de equipe, Drive, GitHub, Figma, os tópicos do Telegram e a sua apresentação, agenda coletiva, grade horária e o ambiente de desenvolvimento.
 
 - [how-to] **Navegar no Notion** — core — `docs/onboarding/acesso-ao-notion.md`
 - [how-to] **Preencher o seu perfil na página de equipe** — core — `docs/onboarding/perfil-na-pagina-de-equipe.md`
 - [how-to] **Navegar no Drive** — core — `docs/onboarding/acesso-ao-drive.md`
 - [how-to] **Navegar no GitHub** — core — `docs/onboarding/acesso-ao-github.md`
 - [how-to] **Navegar no Figma** — support — `docs/onboarding/acesso-ao-figma.md`
-- [how-to] **Entrar no grupo do Telegram** — core — `docs/onboarding/entrar-no-telegram.md`
+- [how-to] **Conhecer os tópicos do Telegram e se apresentar** — core — `docs/onboarding/entrar-no-telegram.md`
 - [how-to] **Entrar na agenda coletiva do Google** — core — `docs/onboarding/agenda-coletiva.md`
 - [how-to] **Preencher a planilha de grade horária** — core — `docs/onboarding/grade-horaria.md`
 - [tutorial] **Configurar o ambiente de desenvolvimento** — support — `docs/onboarding/ambiente-de-desenvolvimento.md`
@@ -71,8 +71,6 @@ As frentes de trabalho, as pessoas e as responsabilidades de cada time.
 
 ## Nível 8 · Como a gente trabalha
 Etapa: Ritmo · Ícone: clipboard-document-list
-Os tópicos do Telegram, a sua apresentação à equipe, as reuniões e os relatórios.
+As reuniões e os relatórios da equipe.
 
-- [reference] **Seguir o Geral e os tópicos do seu time e do seu projeto** — core — `docs/onboarding/topicos-do-telegram.md`
-- [how-to] **Se apresentar no tópico Geral** — core — `docs/onboarding/se-apresentar.md`
 - [explanation] **Participar do seu primeiro alinhamento semanal** — capstone — `docs/onboarding/ritmo-e-alinhamento-semanal.md`
