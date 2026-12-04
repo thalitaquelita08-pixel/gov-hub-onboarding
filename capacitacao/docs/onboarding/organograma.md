@@ -19,80 +19,60 @@ em outras frentes quando quiser: a colaboração de todos é o que aprimora o pr
 
 ## Times
 
-### Engenharia de Dados (12)
+### Engenharia de Dados
 
-- Davi de Aguiar Vieira
-- Mateus de Castro Santos
-- Gustavo Roberto Silva de Melo
-- Lucas Gama de Araújo Bottino
-- Tiago Santos Bittencourt
-- Wallyson Paulo Costa Souza
-- Ingrid Alves Rocha
-- Caio Melo Borges
-- Maria Clara Sena de Lima
-- Luana Carvalho de Almeida
-- Milena Fernandes Rocha
-- Ana Luísa
+A definir.
 
-### Ciência de Dados (3)
+### Ciência de Dados
 
-- João Pedro Amoêdo de Victor Coutinho
-- Gustavo Soares Fernandes Coelho
-- Vitor Pereira Soares
+A definir.
 
-### Gestão Administrativa e Financeira (2)
+### Gestão Administrativa e Financeira
 
-- Loana Nunes Velasco
-- Gislene Octacília Guedes
+A definir.
 
-### Cibersegurança (1)
+### Cibersegurança
 
-- Rodolfo Cabral Neves
+A definir.
 
-### Governança de Dados (1)
+### Governança de Dados
 
-- Camille Moura
+A definir.
 
-### Produto (3)
+### Produto
 
-- João Henrique Egewarth
-- Luiza Maluf Amorim
-- Juan Pablo Ricarte
+A definir.
 
-### Políticas Públicas (2)
+### Políticas Públicas
 
-- Paula Letícia Gomes dos Reis Ribeiro
-- Milena Coimbra de Carvalho
+A definir.
 
-### Comunidade (1)
+### Comunidade
 
-- Mário Sérgio de Oliveira Queiroz
+A definir.
 
-### Capacitação (1)
+### Capacitação
 
-- Juliana Petrocchi Rodrigues
+A definir.
 
-### Arquitetura e Infraestrutura (3)
+### Arquitetura e Infraestrutura
 
-- Arthur Alves Melo
-- Yara Xavier de Sousa
-- Mateus Henrique Queiroz Magalhães Sousa
+A definir.
 
-### Comunicação (2)
+### Comunicação
 
-- Kízia Mesquita Fonseca
-- Thalita Quelita Silva Gomes
+A definir.
 
-### Pesquisa (1)
+### Pesquisa
 
-- Isaque Alves de Lima
+A definir.
 
-### Gestão (1)
+### Gestão
 
-- Luiza Davison
+A definir.
 
-### Gestão do Conhecimento (1)
+### Gestão do Conhecimento
 
-- Arthur Palhares Ferreira Silva
+A definir.
 
 Quando terminar, clique em **Concluir e avançar**.

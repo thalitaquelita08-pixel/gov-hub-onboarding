@@ -8,13 +8,13 @@ Alguns exemplos do que fica com cada área:
 
 | Área | Do que cuida |
 |---|---|
-| **Produto** | Ferramentas e visualizações entregues. |
-| **Arquitetura e infraestrutura** | Arquitetura e infraestrutura dos sistemas. |
-| **Segurança da informação** | Boas práticas e cuidados com a segurança. |
-| **Governança** | Relações com parceiros, acordos e sustentabilidade. |
-| **Políticas públicas** | Temas e análises de políticas públicas. |
-| **Capacitação** | Formação e aprendizado da equipe. |
-| **Comunicação** | Conteúdo, divulgação e redes. |
+| **Produto** | A definir. |
+| **Arquitetura e infraestrutura** | A definir. |
+| **Segurança da informação** | A definir. |
+| **Governança** | A definir. |
+| **Políticas públicas** | A definir. |
+| **Capacitação** | A definir. |
+| **Comunicação** | A definir. |
 
 A lista completa de responsabilidades de cada time ainda vai ser adicionada aqui.
 
