@@ -12,7 +12,7 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 - [Assistir ao vídeo de onboarding](../onboarding/video-de-onboarding.md) — *Tutorial* · **Essencial**
 
 ### Nível 2 · Ferramentas e acessos
-*Notion e a página de equipe, Drive, GitHub, Figma, os tópicos do Telegram e a sua apresentação, agenda coletiva, grade horária e o ambiente de desenvolvimento.*
+*As ferramentas que usamos no dia a dia: Notion, Drive, GitHub, Figma, Telegram e a agenda coletiva. Nesta etapa você também cria o seu perfil, se apresenta à equipe, preenche a grade horária e configura o ambiente de desenvolvimento.*
 - [Navegar no Notion](../onboarding/acesso-ao-notion.md) — *Guia* · **Essencial**
 - [Preencher o seu perfil na página de equipe](../onboarding/perfil-na-pagina-de-equipe.md) — *Guia* · **Essencial**
 - [Navegar no Drive](../onboarding/acesso-ao-drive.md) — *Guia* · **Essencial**
@@ -34,7 +34,7 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 
 ### Nível 5 · Quem somos
 *O Gov Hub: origem, o problema que a gente resolve, missão, metodologia e atuação.*
-- [De onde a gente vem e que problema resolve?](../onboarding/de-onde-a-gente-vem.md) — *Explicação* · **Essencial**
+- [De onde a gente vem e que problema resolvemos?](../onboarding/de-onde-a-gente-vem.md) — *Explicação* · **Essencial**
 - [Missão, visão e valores](../onboarding/missao-visao-e-valores.md) — *Explicação* · **Essencial**
 - [Metodologia e atuação do Gov Hub](../onboarding/metodologia-e-atuacao.md) — *Explicação* · **Essencial**
 
@@ -44,9 +44,10 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 - [Conhecer a fundo o seu projeto](../onboarding/seu-projeto.md) — *Guia* · **Essencial**
 
 ### Nível 7 · Times e equipe
-*As frentes de trabalho, as pessoas e as responsabilidades de cada time.*
+*As frentes de trabalho, as pessoas, as responsabilidades de cada time e o que esperamos de você.*
 - [Encontrar o seu time no organograma](../onboarding/organograma.md) — *Referência* · **Essencial**
 - [Entender as responsabilidades do seu time](../onboarding/responsabilidades-do-time.md) — *Guia* · **Essencial**
+- [O que esperamos de você](../onboarding/o-que-esperamos-de-voce.md) — *Explicação* · **Essencial**
 
 ### Nível 8 · Como a gente trabalha
 *As reuniões e os relatórios da equipe.*

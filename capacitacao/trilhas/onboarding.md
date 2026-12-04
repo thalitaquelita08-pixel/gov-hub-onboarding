@@ -3,7 +3,7 @@ slug: onboarding
 titulo: Onboarding Gov Hub
 descricao: Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab Livre, quem somos, com quem trabalhamos, quem é quem e como a gente se organiza.
 categoria: negocial
-chamada: Seja bem-vindo(a) ao Gov Hub. Esta trilha te leva pelo essencial em oito etapas: as ferramentas que você vai usar, o Lab Livre, quem somos, com quem trabalhamos, quem é quem e como a gente se organiza. Cada etapa tem tarefas curtas: conclua cada uma e acompanhe aqui o quanto falta.
+chamada: Bem-vindo(a)! Que bom ter você com a gente. Esta trilha é o seu ponto de partida no projeto. Aqui você vai conhecer as ferramentas que vai usar no dia a dia, quem somos, com quem trabalhamos, como a gente se organiza etc. A ideia é que, ao final, você entenda como o projeto funciona e saiba onde encontrar o que precisa para começar a trabalhar.
 etapas: Boas-vindas=Boas-vindas | Ferramentas=Ferramentas e acessos | Links=Marca e links úteis | Laboratório=Laboratório | Quem somos=Quem somos | Parcerias=Parcerias e projetos | Equipe=Times e equipe | Ritmo=Como a gente trabalha
 etapas_subtitulo: Oito etapas, no seu ritmo: dos acessos ao dia a dia da equipe
 ---
@@ -22,7 +22,7 @@ O que é esta trilha, para que ela serve e como funciona.
 
 ## Nível 2 · Ferramentas e acessos
 Etapa: Ferramentas · Ícone: wrench
-Notion e a página de equipe, Drive, GitHub, Figma, os tópicos do Telegram e a sua apresentação, agenda coletiva, grade horária e o ambiente de desenvolvimento.
+As ferramentas que usamos no dia a dia: Notion, Drive, GitHub, Figma, Telegram e a agenda coletiva. Nesta etapa você também cria o seu perfil, se apresenta à equipe, preenche a grade horária e configura o ambiente de desenvolvimento.
 
 - [how-to] **Navegar no Notion** — core — `docs/onboarding/acesso-ao-notion.md`
 - [how-to] **Preencher o seu perfil na página de equipe** — core — `docs/onboarding/perfil-na-pagina-de-equipe.md`
@@ -51,7 +51,7 @@ O que é o Lab Livre, como funciona, como se organiza e como o Gov Hub faz parte
 Etapa: Quem somos · Ícone: heart
 O Gov Hub: origem, o problema que a gente resolve, missão, metodologia e atuação.
 
-- [explanation] **De onde a gente vem e que problema resolve?** — core — `docs/onboarding/de-onde-a-gente-vem.md`
+- [explanation] **De onde a gente vem e que problema resolvemos?** — core — `docs/onboarding/de-onde-a-gente-vem.md`
 - [explanation] **Missão, visão e valores** — core — `docs/onboarding/missao-visao-e-valores.md`
 - [explanation] **Metodologia e atuação do Gov Hub** — core — `docs/onboarding/metodologia-e-atuacao.md`
 
@@ -64,10 +64,11 @@ Os órgãos parceiros, o que cada projeto faz e onde se aprofundar no seu.
 
 ## Nível 7 · Times e equipe
 Etapa: Equipe · Ícone: square-2-stack
-As frentes de trabalho, as pessoas e as responsabilidades de cada time.
+As frentes de trabalho, as pessoas, as responsabilidades de cada time e o que esperamos de você.
 
 - [reference] **Encontrar o seu time no organograma** — core — `docs/onboarding/organograma.md`
 - [how-to] **Entender as responsabilidades do seu time** — core — `docs/onboarding/responsabilidades-do-time.md`
+- [explanation] **O que esperamos de você** — core — `docs/onboarding/o-que-esperamos-de-voce.md`
 
 ## Nível 8 · Como a gente trabalha
 Etapa: Ritmo · Ícone: clipboard-document-list

@@ -51,7 +51,8 @@ function montarTrilhaVertical() {
       el('span', { class: 'node' }, String(n.numero)),
       el('span', { class: 'tbody' },
         el('h3', {}, rotuloNivel(n)),
-        n.descricao ? el('p', {}, n.descricao) : null,
+        // No onboarding a visão geral mostra só os títulos; a descrição fica na tela da etapa.
+        n.descricao && slug !== 'onboarding' ? el('p', {}, n.descricao) : null,
         el('span', { class: 'tmeta' },
           emBreve(n) ? null : el('span', { class: 'mbar', 'aria-hidden': 'true' }, el('i')),
           emBreve(n) ? null : el('span', { class: 'mcount' }),

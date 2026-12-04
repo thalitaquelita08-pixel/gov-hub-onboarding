@@ -1,4 +1,4 @@
-# De onde a gente vem e que problema resolve?
+# De onde a gente vem e que problema resolvemos?
 
 > Tipo: **Explicação**
 
