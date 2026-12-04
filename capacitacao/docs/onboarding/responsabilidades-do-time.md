@@ -8,6 +8,8 @@ Alguns exemplos do que fica com cada área:
 
 | Área | Do que cuida |
 |---|---|
+| **Engenharia de dados** | A definir. |
+| **Design** | A definir. |
 | **Produto** | A definir. |
 | **Arquitetura e infraestrutura** | A definir. |
 | **Segurança da informação** | A definir. |
