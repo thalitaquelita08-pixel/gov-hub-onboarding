@@ -8,10 +8,10 @@
 
 ## Para quem é
 
-Para quem vai mexer com código e dados. A configuração é feita com a ajuda de alguém do time.
+Para quem vai mexer com código e dados.
 
-## Como fazer
+## Como funciona
 
-1. Combine com alguém do seu time um horário para configurar o ambiente juntos.
+Alguém do seu time vai dar o suporte para configurar o ambiente junto com você.
 
 Quando terminar, clique em **Concluir e avançar**.
