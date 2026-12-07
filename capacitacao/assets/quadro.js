@@ -160,6 +160,7 @@ let projetos = [];
 let atual = null;
 
 async function abrir(slug, { foco = false } = {}) {
+  const frenteUrl = new URLSearchParams(location.search).get('frente');   // antes de a URL mudar
   atual = slug;
   salvar(slug);
   history.replaceState(null, '', 'quadro.html?projeto=' + encodeURIComponent(slug));
@@ -180,21 +181,42 @@ async function abrir(slug, { foco = false } = {}) {
   if (atual !== slug) return;   // outra aba foi escolhida enquanto carregava
   if (!d) { painel.replaceChildren(el('p', { class: 'msg' }, 'Não foi possível carregar o quadro deste projeto.')); return; }
 
+  desenhar(info, d, frenteUrl, { foco });
+}
+
+// Frentes transversais: cada frente é um botão e tem as suas próprias metas, próximas entregas e
+// linha do tempo (em d.frentes[i]). A frente escolhida fica na URL (&frente=<slug>).
+const slugDe = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const frentesDe = (d) => (d.frentes || []).map((f) => (typeof f === 'string' ? { nome: f } : f))
+  .map((f) => ({ ...f, slug: f.slug || slugDe(f.nome) }));
+
+function desenhar(info, d, frentePedida, { foco = false } = {}) {
+  const painel = $('painel');
+  const frentes = frentesDe(d);
+  const frente = frentes.length ? (frentes.find((f) => f.slug === frentePedida) || frentes[0]) : null;
+  if (frente) history.replaceState(null, '', 'quadro.html?projeto=' + encodeURIComponent(info.slug) + '&frente=' + encodeURIComponent(frente.slug));
+  const dados = frente || d;   // com frentes, os blocos mostram a frente escolhida
+
   painel.replaceChildren(...[   // replaceChildren escreveria "null" na página: os blocos vazios saem antes
     el('header', { class: 'q-cab' },
       info.sigla !== info.nome ? el('p', { class: 'kicker' }, info.sigla) : null,
       el('h2', { class: 'bloco-titulo' }, info.nome),
       d.titulo ? el('p', { class: 'q-subtitulo' }, d.titulo) : null,
       d.periodo ? el('p', { class: 'q-periodo' }, d.periodo) : null,
-      // Aba das frentes transversais: as frentes que ela reúne
-      d.frentes && d.frentes.length ? el('ul', { class: 'q-frentes', 'aria-label': 'Frentes' }, ...d.frentes.map((f) => el('li', {}, f))) : null),
+      frentes.length ? el('div', { class: 'q-frentes', role: 'group', 'aria-label': 'Escolha a frente' },
+        ...frentes.map((f) => el('button', {
+          type: 'button', 'aria-pressed': String(f === frente),
+          onclick: () => { desenhar(info, d, f.slug); painel.querySelector('.q-frente-titulo').focus({ preventScroll: true }); },
+        }, f.nome))) : null),
+    frente ? el('h3', { class: 'q-frente-titulo', tabindex: -1 }, frente.nome) : null,
     d.exemplo ? el('p', { class: 'q-aviso', role: 'note' },
       el('strong', {}, 'Dados de exemplo. '),
       'Este quadro ainda não mostra o projeto real: o conteúdo vai ser preenchido com os relatórios mensais.') : null,
-    d.aviso ? el('p', { class: 'q-aviso', role: 'note' }, el('strong', {}, 'Em construção. '), d.aviso) : null,
-    blocoAgora(d),
-    blocoMetas(d),
-    blocoLinha(d)].filter(Boolean));
+    (dados.aviso || d.aviso) ? el('p', { class: 'q-aviso', role: 'note' }, el('strong', {}, 'Em construção. '), dados.aviso || d.aviso) : null,
+    blocoAgora(dados),
+    blocoMetas(dados),
+    blocoLinha(dados)].filter(Boolean));
   // A linha do tempo abre no fim: os meses mais recentes e o "Próximo" ficam à vista.
   const k = painel.querySelector('.q-kanban');
   if (k) k.scrollLeft = k.scrollWidth;

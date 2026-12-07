@@ -105,6 +105,10 @@
   .q-meta{grid-template-columns:auto minmax(0,1fr);padding:14px}
   .q-meta .chip{grid-column:2;justify-self:start}
 }
-.q-frentes{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.q-frentes li{background:#fff;color:var(--dark-navy);font-size:14px;font-weight:700;border-radius:999px;padding:6px 14px;
-    box-shadow:0 0 0 1.5px var(--border-soft) inset}
+.q-frentes{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.q-frentes button{background:#fff;color:var(--dark-navy);font:inherit;font-size:14px;font-weight:700;border:none;border-radius:999px;
+    padding:7px 16px;cursor:pointer;box-shadow:0 0 0 1.5px var(--border-soft) inset}
+.q-frentes button:hover{box-shadow:0 0 0 1.5px var(--primary-purple) inset}
+.q-frentes button[aria-pressed="true"]{background:var(--primary-purple);color:#fff;box-shadow:none}
+.q-frente-titulo{font-size:22px;color:var(--dark-navy);margin:0 0 16px}
+.q-frente-titulo:focus{outline:none}
