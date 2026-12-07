@@ -1,0 +1,884 @@
+{
+  "projeto": "Frentes transversais",
+  "frentes": [
+    {
+      "slug": "gestao",
+      "nome": "Gestão",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Rituais e acompanhamento da equipe",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Diagnóstico do método de trabalho interno",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Retrospectiva mensal com a equipe",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Board técnico no Notion",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Vídeo de orientação sobre o uso do Notion",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Relatório mensal",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Kit de Contexto e Conhecimento",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Nova jornada de onboarding interno (trilha de onboarding)",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Documento base dos projetos no Notion",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Template do documento de abertura dos projetos",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Roteiros de reunião com TI, de onboarding externo e de oficinas",
+              "situacao": "nao-iniciada"
+            },
+            {
+              "titulo": "Fluxograma do processo e painel de acompanhamento como produtos para a equipe",
+              "situacao": "andamento"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "Dinâmica para pactuar as atribuições entre as frentes, no balanço e planejamento do ano"
+      ],
+      "resumo": [
+        "Diagnóstico do método de trabalho interno e planejamento de ações para deixar os processos mais ágeis.",
+        "Primeira retrospectiva com a equipe completa, que gerou acordos de boas práticas. A retrospectiva passa a ser mensal.",
+        "Board técnico no Notion lançado, para acompanhar os pacotes de issues técnicas em visão mais ampla.",
+        "Vídeo de orientação sobre o uso do Notion gravado.",
+        "Relatório mensal criado e primeiro relatório entregue.",
+        "Segunda retrospectiva geral realizada, com plano de ação e acompanhamento dos encaminhamentos.",
+        "Realinhamento coletivo dos produtos da gestão para a equipe interna, puxado pelo Núcleo de Políticas Públicas: o fluxograma do processo e o painel de acompanhamento estão sendo repensados como produtos para a equipe.",
+        "Na visão de produtos do Gov Hub, a gestão cuida do Kit de Contexto e Conhecimento: onboarding com o fluxograma do Gov Hub e as atribuições de cada frente, documento base de cada projeto e roteiros e metodologias comuns (oficinas, reuniões com TI, documento de abertura, prestação de contas, relatório de diagnóstico e capacitação).",
+        "Retrospectiva mensal retomada, com novos encaminhamentos.",
+        "Começo da produção dos produtos sistematizados com o Núcleo de Políticas Públicas: toolkit com templates e roteiros das etapas da metodologia, nova jornada de onboarding interno e documento base de cada projeto no Notion.",
+        "Nova jornada de onboarding interno com a plataforma estruturada e os conteúdos em revisão, e documentação dos projetos no Notion em andamento.",
+        "Template do documento de abertura dos projetos pronto, dentro do toolkit da metodologia. Faltam os roteiros de reunião com TI, de onboarding externo e de oficinas.",
+        "Documento base dos projetos estruturado no Notion, para cada projeto preencher. Nova jornada de onboarding interno em revisão final."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "governanca",
+      "nome": "Governança",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Diagnóstico e riscos",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Análise dos desafios de governança dos projetos",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Matriz de risco do Gov Hub",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Indicadores de sucesso e parâmetros de qualidade das entregas",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Estudo sobre gestão de metadados dos projetos",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Proteção de dados e LGPD",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Treinamento inicial de LGPD para a equipe",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Guias internos para a gestão de dados sensíveis",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "RIPD e ROPA do MinC",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Skills e guias para levar o processo de LGPD aos outros projetos",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Materiais sobre cibersegurança e LGPD para a equipe e os órgãos parceiros",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Estrutura de governança e encerramento dos projetos",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Proposta de estrutura de governança, alinhada com o MinC",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Padronização do encerramento e passagem dos projetos (offboarding)",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "4",
+          "titulo": "Apoio aos projetos e ao Datathon",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Apoio à estruturação do Núcleo de Políticas Públicas",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Mapeamento de fontes de dados para o eixo de cultura digital do Datathon",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Facilitação dos grupos dos Eixos 1 e 2 no Datathon",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "Skills de documentação para compliance com a LGPD",
+        "RIPD e ROPA (versão 0) de todos os projetos",
+        "Guia para o uso seguro de IA no Gov Hub"
+      ],
+      "resumo": [
+        "Análise do andamento dos projetos concluída, com os principais desafios de governança identificados. O mapeamento segue junto com a consolidação da metodologia do Gov Hub.",
+        "Primeira matriz de risco do Gov Hub concluída, que serve de base para as outras discussões de governança.",
+        "Indicadores de sucesso e parâmetros de qualidade das entregas: primeiro rascunho concluído e em refinamento.",
+        "Estudo sobre gestão de metadados dos projetos em andamento.",
+        "Apoio à estruturação do Núcleo de Políticas Públicas.",
+        "Mapeamento de fontes de dados para o eixo de cultura digital do Datathon da Cultura.",
+        "Materiais sobre cibersegurança e LGPD em preparação, para discussão com a equipe e os órgãos parceiros. Revisão e padronização de um projeto em andamento.",
+        "Na visão de produtos do Gov Hub, a governança cuida, com a equipe de dados, do Catálogo e Dicionário de Dados: catálogo das bases, dicionário de dados e metadados e a relação entre os dados.",
+        "Apoio ao Datathon da Cultura, com a facilitação do grupo do Eixo 1 e apoio ao do Eixo 2.",
+        "Primeiro alinhamento sobre proteção de dados pessoais com o MinC, com o RIPD e o ROPA do projeto feitos. A proposta de estrutura de governança está sendo alinhada com o MinC.",
+        "Padronização do encerramento e passagem dos projetos (offboarding) em andamento.",
+        "Treinamento inicial de LGPD para a equipe realizado, com novas sessões de aprofundamento combinadas, e guias internos para a gestão de dados sensíveis concluídos.",
+        "RIPD e ROPA do MinC prontos, aguardando validação. Skills e guias de documentação para levar o processo de LGPD aos outros projetos em elaboração."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "politicas-publicas",
+      "nome": "Políticas Públicas",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Estruturação do Núcleo",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Escuta com a equipe sobre o que se espera do Núcleo",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Papel do Núcleo definido em quatro momentos",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Prioridades do Núcleo definidas",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Mapeamento das políticas",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Fluxo da política de compras públicas, com guia de leitura (MGI)",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Fluxo da política e guia de leitura do fluxo de TEDs (MIR)",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Fluxos das linhas subsidiada e financiada (Cidades)",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Produtos e públicos do Gov Hub",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Mapeamento dos públicos do Gov Hub",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Visão sistematizada dos produtos do Gov Hub",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Leitura coletiva dos materiais sistematizados pela equipe",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "Glossário de políticas públicas",
+        "Guias de leitura dos fluxos das políticas, conectados à plataforma",
+        "Rodadas formativas sobre temas transversais de políticas públicas"
+      ],
+      "resumo": [
+        "Objetivo do Núcleo de Políticas Públicas: fazer a ponte entre a política pública e a jornada dos dados, ajudando o Gov Hub a compreender o problema público, definir as perguntas relevantes, identificar os dados necessários e validar se as soluções fazem sentido para a política e para o órgão.",
+        "A atuação se organiza em quatro momentos: compreender (contextualizar a política, seus objetivos, atores, conceitos e problemas), mapear (da política às perguntas, às informações necessárias, aos dados disponíveis e às lacunas), orientar (apoiar escopo, requisitos, prioridades e roadmap com as equipes técnicas e o órgão) e validar e sustentar (avaliar se a entrega responde ao problema e apoiar o órgão na apropriação e na continuidade da solução).",
+        "Escuta com a equipe, por formulário anônimo, sobre o que se espera do Núcleo. Pontos que apareceram: a tradução da política para a equipe, a contextualização antes de entrar nos projetos, um glossário de políticas públicas, rodadas formativas em temas transversais e a presença do Núcleo em todo o ciclo do projeto, como ponte com a equipe técnica.",
+        "Prioridades definidas: socializar as discussões tecnopolíticas com as outras equipes, estruturar uma proposta de produto a partir dos mapeamentos, documentar projetos, decisões e aprendizados de forma coletiva, organizar um primeiro diálogo interno sobre políticas públicas e participar mais do embarque nos projetos.",
+        "Mapeamento dos públicos do Gov Hub e do que cada um busca: servidores de TI e de dados, gestores públicos, a equipe interna, jornalistas, organizações da sociedade civil, financiadores e parceiros, e pesquisadores e estudantes.",
+        "Visão sistematizada dos produtos do Gov Hub, construída com as frentes de produtos e comunicação: Jornada da Política ao Dado; Kit de Contexto e Conhecimento; Catálogo e Dicionário de Dados; Toolkit de Desenvolvimento e Transferência; e Camada de Produtos e Acesso aos Dados (boletim e plataforma para gestão, controle social, pesquisa e jornalismo).",
+        "Mapeamentos das políticas com guias de leitura: fluxo da política de compras públicas (MGI), fluxo da política do planejamento ao monitoramento e guia de leitura do fluxo de TEDs (MIR) e fluxos das linhas subsidiada e financiada (Cidades). Os guias trazem a descrição de cada etapa, achados, boxes com os conceitos e uma página de metodologia.",
+        "Leitura coletiva dos materiais sistematizados pela equipe (método de mapeamento político e de dados, metodologia, artefatos, processos de trabalho, onboarding e plano de comunicação), com as frentes de produtos e comunicação, em setembro de 2026."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "comunidade",
+      "nome": "Comunidade",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Eventos e encontros",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Datathon da Cultura",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "1º Encontro de Gestores, no Ipea",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Participação no NOSS",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Participação na Python Brasil",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Relacionamento com os parceiros",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Estratégia de relacionamento com a comunidade de parceiros",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Boletim mensal aos parceiros planejado e primeiro envio",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Sistematização do fluxo dos indicadores da cultura apresentada ao comitê gestor do SNIIC",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "Encontro das equipes de TI dos órgãos parceiros"
+      ],
+      "resumo": [
+        "Participação no NOSS, evento da comunidade de software livre, com um painel sobre uso de software livre em políticas públicas.",
+        "Estratégia de relacionamento com a comunidade de parceiros organizada.",
+        "Datathon da Cultura realizado nos dias 9 e 10 de setembro, no espaço cultural do TCU, em Brasília, com 104 participantes de 35 organizações. O encontro combinou trabalho coletivo sobre dados e indicadores culturais com a construção de uma agenda comum de monitoramento das políticas culturais para os próximos 10 anos. A preparação teve metodologia em sprints, encontros com as pessoas mentoras e 8 oficinas online.",
+        "1º Encontro de Gestores realizado no Ipea, com escuta e facilitação junto a representantes do MinC, das Cidades, do Ipea, do MIR e do MGI.",
+        "Sistematização do fluxo de informação dos indicadores da cultura apresentada ao comitê gestor do SNIIC.",
+        "Boletim mensal do Gov Hub planejado, para cada órgão parceiro acompanhar os avanços dos outros. Foi um encaminhamento do encontro de gestores.",
+        "Primeiro boletim mensal enviado aos parceiros do Gov Hub.",
+        "Participação na Python Brasil, com um bate-papo sobre soberania digital em que o Gov Hub foi apresentado."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "design",
+      "nome": "Design",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Capacitação em dados",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Trilha de capacitação em dashboards e visualização de dados",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Acompanhamento das capacitações com as equipes do Ipea",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Plataforma Gov Hub e Design System",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Definição do produto e protótipo apresentado ao MGI",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Telas e jornada do usuário da plataforma",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Design System do Gov Hub",
+              "situacao": "andamento"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "O mínimo do Design System para o time trabalhar",
+        "Aprofundar o uso de IA na plataforma",
+        "Finalizar a jornada do usuário com as telas em baixa fidelidade"
+      ],
+      "resumo": [
+        "Documentação do conteúdo de uma trilha de capacitação sobre dashboards e visualização de dados concluída e em aprovação: conceitos básicos, regras, escolha de gráficos, hierarquia da informação e narrativa, pensada para quem faz dashboards no Power BI ou no Superset e quer sair das planilhas.",
+        "Trilha de capacitação finalizada: roadmap interativo organizado com o framework Diátaxis, com o conteúdo aplicado e revisado.",
+        "Acompanhamento das capacitações via Teams com as equipes do Ipea, para tirar dúvidas e recolher as observações das pessoas usuárias.",
+        "Plataforma Gov Hub em desenvolvimento com o projeto do MGI: definição do produto, apresentação ao MGI, telas e estudo de soluções de UI/UX, com e sem apoio da IA do laboratório.",
+        "Design System do Gov Hub em criação, para manter a identidade coerente entre os produtos do laboratório."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "comunicacao",
+      "nome": "Comunicação",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Site e presença digital",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Seção \"Quem somos\" do site atualizada",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "E-mail institucional criado e integrado ao Figma",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Relatório com melhorias para a comunicação do site",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Conteúdos do site atualizados",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Reformulação do site, com o Núcleo de Políticas Públicas",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Redes sociais",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Postagens no Instagram e no LinkedIn retomadas, com planejamento e constância",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Posts do Instagram na nova identidade visual",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Conteúdos técnicos nas redes sociais",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Álbum de fotos do Gov Hub no Flickr",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Eventos",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Produção do Datathon com o MinC",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Organização do 1º Encontro de Gestores, no Ipea",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Cobertura da oficina do MGI, com fotos e vídeos",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Materiais em inglês e espanhol para conferências internacionais",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Acervo de fotos e vídeos organizado, com o Datathon e o Encontro de Gestores",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "4",
+          "titulo": "Comunicação institucional",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Primeiro boletim mensal aos gestores",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Segunda edição do boletim mensal aos parceiros",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Relatório do Datathon diagramado e entregue",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Documentação descritiva do projeto com o Ministério das Cidades",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Manual de onboarding para os órgãos parceiros",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "5",
+          "titulo": "Identidade visual e materiais institucionais",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Slides de onboarding interno e externo atualizados, com novo template",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Adesivos com a nova identidade visual",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Arte dos brindes institucionais",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "6",
+          "titulo": "Comunicação e organização interna",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Reorganização interna: avaliação do site, das redes, do posicionamento e dos públicos",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Diretrizes de interação e escuta, com a frente de comunidade",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Públicos prioritários, secundários e terciários definidos, com o Núcleo de Políticas Públicas",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Trilha de onboarding interno, com a frente de gestão",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Quadro do Projeto",
+              "situacao": "andamento"
+            }
+          ]
+        }
+      ],
+      "proximos": [
+        "Posts sobre os eventos mais importantes do ano",
+        "Planejar os próximos passos para 2027"
+      ],
+      "resumo": [
+        "Reorganização interna: avaliação do site, das redes sociais, do posicionamento e dos públicos do Gov Hub.",
+        "Atualização da seção \"Quem somos\" do site, criação do e-mail govhub@unb.br, já integrado ao Figma, e relatório com melhorias para a comunicação do site.",
+        "Slides de onboarding interno e externo atualizados, com um novo template de slides.",
+        "Manual de onboarding para os órgãos parceiros em avaliação.",
+        "Cobertura da oficina do MGI com fotos e vídeos.",
+        "Diretrizes de interação e escuta construídas com a frente de comunidade.",
+        "Começo da documentação descritiva do projeto com o Ministério das Cidades.",
+        "Produção do Datathon com o MinC: termo de referência, visita técnica, material impresso, documentação do evento, logística com os participantes e montagem e desmontagem.",
+        "Organização do 1º Encontro de Gestores do Gov Hub, no Ipea.",
+        "Reformulação do site e definição dos públicos do Gov Hub, com o Núcleo de Políticas Públicas, em andamento.",
+        "Na visão de produtos do Gov Hub, a comunicação cuida do boletim, que faz parte da Camada de Produtos e Acesso aos Dados.",
+        "Postagens no Instagram e no LinkedIn retomadas, com planejamento e constância.",
+        "Materiais de comunicação em inglês e espanhol para conferências internacionais.",
+        "Álbum de fotos do Gov Hub no Flickr e acervo de fotos e vídeos organizado, com o Datathon e o Encontro de Gestores.",
+        "Primeiro boletim aos gestores diagramado, para envio até o dia 5 de cada mês, e adesivos com a nova identidade visual.",
+        "Conteúdos do site atualizados e página de onboarding interno em estruturação, com a frente de gestão.",
+        "Segunda edição do boletim mensal aos parceiros, posts do Instagram na nova identidade visual e diagramação do relatório do Datathon.",
+        "Conteúdos técnicos nas redes sociais, página de onboarding interno em finalização, com vídeo, e definição dos públicos prioritários, secundários e terciários, com o Núcleo de Políticas Públicas.",
+        "Relatório do Datathon diagramado e entregue, e arte dos brindes institucionais."
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "ciberseguranca",
+      "nome": "Cibersegurança",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Análise de vulnerabilidades",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Estudo dos repositórios das frentes do projeto",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Análise de segurança de um projeto parceiro, com mitigação e relatório",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Análise de vulnerabilidades de todos os projetos, com relatório geral",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Guia de ferramentas de segurança (SAST e SCA) para desenvolvedores",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Alinhamento sobre segurança no CI/CD com os responsáveis técnicos",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Proteção de dados e LGPD",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Estudo dos documentos protocolares da LGPD",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Protocolos de anonimização de dados",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Contribuições ao sensitive-data-mapper",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Resposta a incidentes e conformidade",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Procedimento de resposta a incidentes",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "ADRs de segurança da informação",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Relatórios de conformidade e auditoria",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Guia de capacitação em segurança da informação",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "resumo": [
+        "Estudo dos repositórios das frentes do projeto para entender a estrutura do código e identificar pontos que possam comprometer a infraestrutura.",
+        "Análise de segurança de um repositório e de um servidor de um projeto parceiro, com mitigação dos problemas encontrados e relatório.",
+        "Estudos sobre LGPD em andamento.",
+        "Estudo do uso de RAG no processo de anonimização de bancos de dados, com os protocolos de anonimização em elaboração.",
+        "Procedimento de resposta a possíveis incidentes concluído.",
+        "Estudo dos documentos protocolares da LGPD concluído.",
+        "Análise de vulnerabilidades de todos os projetos concluída, com um relatório geral.",
+        "Guia para os desenvolvedores sobre ferramentas de segurança (SAST e SCA), para identificar e corrigir vulnerabilidades durante o desenvolvimento.",
+        "Contribuições ao repositório sensitive-data-mapper, que mapeia os dados sensíveis dos bancos de dados.",
+        "Reuniões com as pessoas responsáveis técnicas sobre segurança no CI/CD.",
+        "Protocolos de anonimização de dados finalizados e em revisão.",
+        "Em elaboração: relatórios de conformidade e auditoria, ADR de segurança para o tratamento de incidentes e guia de capacitação em segurança da informação.",
+        "Guia de capacitação em segurança da informação para analistas e engenheiros de dados concluído.",
+        "ADRs de segurança da informação e relatórios de conformidade consolidados."
+      ],
+      "proximos": [
+        "Seguir com as atividades de governança do MinC"
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "gestao-do-conhecimento",
+      "nome": "Gestão do Conhecimento",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Documentação técnica",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Quatro documentações técnicas no repositório",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Documentação do Gov Hub integrada ao repositório principal",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Documentação do OpenMetadata e das configurações do Airflow",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "README do repositório principal padronizado",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Guia de ADRs",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Fluxo de contribuição e revisão",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Protocolo de aprovação de Merge Requests",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Proteção da branch principal nos repositórios da organização",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Labels de time, templates de PR e pedido automático de revisão padronizados",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Discussions organizadas e documentadas",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Padrões para a organização",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Pesquisa de boas práticas de grandes projetos open source",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Repositório template do Gov Hub",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Repositório govhub-roadmap",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Guias e templates comuns no repositório .github",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "resumo": [
+        "Quatro documentações técnicas produzidas no repositório, com base no código real: padrões de engenharia (DAGs e dbt), setup local, observabilidade e segurança.",
+        "Documentação do Gov Hub aprimorada e integrada ao repositório principal.",
+        "Protocolo de aprovação de Merge Requests criado, com o fluxo documentado por domínio, e revisores pedidos automaticamente por labels e times.",
+        "Proteção da branch principal configurada nos repositórios da organização.",
+        "Revisão automática por labels ajustada depois do monitoramento, e documentação do OpenMetadata e das configurações do Airflow aprimorada.",
+        "Proteção da branch principal levada aos demais repositórios da organização.",
+        "Repositório template do Gov Hub criado, com orientações mínimas de segurança e governança, checklist inicial e modelo de Pull Request, para os novos repositórios já nascerem padronizados.",
+        "Repositório govhub-roadmap com os documentos de comunidade, contribuição e padrões de commit, branch, PR e revisão.",
+        "Na visão de produtos do Gov Hub, a gestão do conhecimento cuida do Toolkit de Desenvolvimento e Transferência: guia de contribuição, documento de arquitetura, guia de instalação e documentos de capacitação (como incluir uma nova base e como criar um novo modelo de dados).",
+        "README do repositório principal atualizado e padronizado.",
+        "Pesquisa de boas práticas de grandes projetos open source concluída (issues, labels, discussions, templates, contribuição e segurança). A prioridade é fortalecer o repositório .github da organização como base comum.",
+        "Guia de ADRs atualizado: quando registrar uma decisão arquitetural, onde guardar o documento e como incluí-lo no fluxo de issues e PRs.",
+        "Padronização das labels de time, dos templates de PR e do pedido automático de revisão, a partir da revisão dos repositórios principais.",
+        "Discussions organizadas e documentadas para dúvidas e ideias, incluindo quando uma conversa deve virar issue.",
+        "Levantamento de README, guia de contribuição e templates nos repositórios públicos ativos, e guias e templates comuns preparados no repositório .github."
+      ],
+      "proximos": [
+        "Proposta de organização para cada projeto ativo"
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    },
+    {
+      "slug": "arquitetura",
+      "nome": "Infraestrutura/Arquitetura",
+      "metas": [
+        {
+          "numero": "1",
+          "titulo": "Nova arquitetura do Gov Hub",
+          "situacao": "andamento",
+          "entregaveis": [
+            {
+              "titulo": "Desacoplamento das ferramentas, com ingestão em object storage",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Nova organização dos repositórios e repositório central de DAGs e dbts",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Testes da nova arquitetura com o MIR e o MGI como pilotos",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Padronização da arquitetura de todos os projetos",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Repositório esqueleto e novo padrão das DAGs de ingestão",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "dbt em data mesh, com o MinC como piloto",
+              "situacao": "andamento"
+            },
+            {
+              "titulo": "Governança como código",
+              "situacao": "andamento"
+            }
+          ]
+        },
+        {
+          "numero": "2",
+          "titulo": "Ambientes e infraestrutura",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Homologação para MinC, Cidades, MIR e MGI",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Bancos de produção de analytics do Ipea e do MIR e LDAP do Ipea",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Trino e Apache Ranger no ambiente do MinC",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Levantamento dos recursos para a produção das Cidades em nuvem",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "OpenMetadata atualizado para a versão mais recente",
+              "situacao": "concluida"
+            }
+          ]
+        },
+        {
+          "numero": "3",
+          "titulo": "Plataforma e IA",
+          "situacao": "concluida",
+          "entregaveis": [
+            {
+              "titulo": "Primeira versão da proposta da GovHub Platform",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Arquitetura e infraestrutura de RAG para o Datathon",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "GraphRAG TAIS reestruturado, com roteamento por data product",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Fluxo para especialistas dos ministérios documentarem o GraphRAG TAIS pelo OpenMetadata",
+              "situacao": "concluida"
+            },
+            {
+              "titulo": "Artigo sobre o GraphRAG TAIS submetido ao CAIM",
+              "situacao": "concluida"
+            }
+          ]
+        }
+      ],
+      "resumo": [
+        "Nova arquitetura do Gov Hub, com o desacoplamento das ferramentas: a ingestão de todas as DAGs passou a gravar direto em object storage, e o dbt passou a ler da camada Raw. As DAGs já foram adaptadas ao novo modelo.",
+        "Nova arquitetura em testes, com o MIR e o MGI como projetos-piloto. As mudanças são registradas no repositório em ADRs.",
+        "Nova organização dos repositórios e repositório central de DAGs e dbts concluídos, com a coleta só das DAGs e dbts que interessam a cada órgão.",
+        "Ambientes: homologação disponível para MinC, Cidades, MIR e MGI, bancos de produção de analytics criados para o Ipea e o MIR e LDAP do Ipea concluído.",
+        "Trino e Apache Ranger configurados no ambiente do MinC.",
+        "Primeira versão da proposta da GovHub Platform concluída: os dados vão para o portal de dados públicos, e a plataforma consome do portal.",
+        "Levantamento dos recursos para a produção das Cidades em nuvem concluído, com avaliação de uma arquitetura híbrida (nuvem e servidores próprios).",
+        "Arquitetura e infraestrutura de RAG para o Datathon entregues.",
+        "Decisão de padronizar a arquitetura de todos os projetos, depois dos testes com monorepo.",
+        "GraphRAG TAIS: base de conhecimento reestruturada, com roteamento por data product, o que melhorou muito as métricas de recuperação. As visualizações ganharam storytelling, e a instância das Cidades passou a ter bancos de produção.",
+        "Fluxo de governança em que especialistas em dados dos ministérios, mesmo sem formação técnica em software, contribuem com a documentação semântica do GraphRAG TAIS pelo OpenMetadata.",
+        "Artigo sobre a arquitetura do GraphRAG TAIS submetido ao CAIM.",
+        "OpenMetadata atualizado para a versão mais recente. dbt em data mesh implementado em parte, com o MinC como piloto, e repositório esqueleto em refatoração, já com as configurações de segurança.",
+        "Governança como código retomada."
+      ],
+      "proximos": [
+        "Concluir o repositório esqueleto e o novo padrão das DAGs de ingestão",
+        "Refatorar a ingestão do GraphRAG TAIS em DAGs",
+        "Fluxo de segurança para dados sensíveis, com a frente de cibersegurança"
+      ],
+      "metas_fonte": "Metas organizadas a partir das entregas da frente registradas nos relatórios mensais."
+    }
+  ],
+  "atualizado": "Atualizado com os relatórios mensais de maio a novembro de 2026."
+}

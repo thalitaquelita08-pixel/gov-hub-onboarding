@@ -1,0 +1,37 @@
+{
+  "ano": 2025,
+  "abertura": "O que o Gov Hub viveu e construiu em 2025.",
+  "publicacoes": [
+    {
+      "titulo": "Plataforma de Integração de Sistemas Estruturantes da Execução Financeira Federal",
+      "tipo": "Artigo científico (LASDiGov 2025)",
+      "mes": "2025-07",
+      "url": "https://sol.sbc.org.br/index.php/wcge/article/view/36344"
+    },
+    {
+      "titulo": "Livro Gov Hub",
+      "tipo": "Livro",
+      "mes": "2025-09",
+      "descricao": "Guia prático para integrar e qualificar dados públicos, passo a passo, lançado no seminário no Ipea"
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "Seminário Integração e Qualificação de Dados Públicos: Caminhos para a Gestão e a Transparência",
+      "tipo": "Evento do Gov Hub",
+      "mes": "2025-09",
+      "local": "Sede do Ipea, Brasília",
+      "descricao": "23 de setembro, das 9h às 12h, com o lançamento do livro Gov Hub"
+    }
+  ],
+  "parcerias": [],
+  "equipe": {
+    "inicio_do_ano": null,
+    "entraram": null,
+    "sairam": null,
+    "fim_do_ano": null
+  },
+  "redes": [],
+  "destaques": {},
+  "atualizado": "Atualizado com a página do artigo nos anais da SBC e as publicações do Instagram do Gov Hub."
+}
