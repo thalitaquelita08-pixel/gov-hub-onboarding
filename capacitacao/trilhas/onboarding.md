@@ -61,7 +61,6 @@ Os órgãos parceiros, o que cada projeto faz e onde se aprofundar no seu.
 
 - [explanation] **Os cinco projetos com parceiros** — core — `docs/onboarding/projetos-com-parceiros.md`
 - [how-to] **Conhecer a fundo o seu projeto** — core — `docs/onboarding/seu-projeto.md`
-- [reference] **Ver o Quadro do Projeto** — core — `docs/onboarding/quadro-do-projeto.md`
 
 ## Nível 7 · Times e equipe
 Etapa: Equipe · Ícone: square-2-stack
