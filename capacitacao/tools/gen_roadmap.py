@@ -311,7 +311,9 @@ def gen_xmind(meta, levels, caminho):
         os.remove(caminho)
     with zipfile.ZipFile(caminho, "w") as z:
         for nome, obj in (("content.json", content), ("metadata.json", metadata), ("manifest.json", manifest)):
-            z.writestr(zipfile.ZipInfo(nome, date_time=XMIND_DATA), dump(obj), compress_type=zipfile.ZIP_STORED)
+            info = zipfile.ZipInfo(nome, date_time=XMIND_DATA)
+            info.create_system = 3   # "Unix" fixo: no Windows o zipfile grava 0, e o .xmind sairia diferente do CI
+            z.writestr(info, dump(obj), compress_type=zipfile.ZIP_STORED)
 
 
 def gen_texto(meta, levels, caminho):
