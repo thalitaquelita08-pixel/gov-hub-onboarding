@@ -42,6 +42,7 @@ Para quem acabou de chegar na equipe: as ferramentas que você vai usar, o Lab L
 *Os órgãos parceiros, o que cada projeto faz e onde se aprofundar no seu.*
 - [Os cinco projetos com parceiros](../onboarding/projetos-com-parceiros.md) — *Explicação* · **Essencial**
 - [Conhecer a fundo o seu projeto](../onboarding/seu-projeto.md) — *Guia* · **Essencial**
+- [Ver o Quadro do Projeto](../onboarding/quadro-do-projeto.md) — *Referência* · **Essencial**
 
 ### Nível 7 · Times e equipe
 *As frentes de trabalho, as pessoas, as responsabilidades de cada time e o que esperamos de você.*

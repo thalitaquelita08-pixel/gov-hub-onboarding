@@ -272,6 +272,16 @@
           "papel": "core",
           "papel_nome": "Essencial",
           "icone": "assets/icones/wrench-sober.svg"
+        },
+        {
+          "id": "onboarding/quadro-do-projeto",
+          "titulo": "Ver o Quadro do Projeto",
+          "doc": "docs/onboarding/quadro-do-projeto.md",
+          "tipo": "referencia",
+          "tipo_nome": "Referência",
+          "papel": "core",
+          "papel_nome": "Essencial",
+          "icone": "assets/icones/document-text-sober.svg"
         }
       ]
     },

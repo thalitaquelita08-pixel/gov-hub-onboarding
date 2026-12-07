@@ -1,0 +1,35 @@
+{
+  "_aviso": "Lista dos projetos do Quadro do Projeto (quadro.html), na ordem das sub-abas. Cada projeto tem o seu <slug>.json nesta pasta.",
+  "projetos": [
+    {
+      "slug": "ipea",
+      "sigla": "Ipea",
+      "nome": "Instituto de Pesquisa Econômica Aplicada"
+    },
+    {
+      "slug": "mir",
+      "sigla": "MIR",
+      "nome": "Ministério da Igualdade Racial"
+    },
+    {
+      "slug": "cidades",
+      "sigla": "Cidades",
+      "nome": "Ministério das Cidades"
+    },
+    {
+      "slug": "minc",
+      "sigla": "MinC",
+      "nome": "Ministério da Cultura"
+    },
+    {
+      "slug": "mgi",
+      "sigla": "MGI",
+      "nome": "Ministério da Gestão e da Inovação"
+    },
+    {
+      "slug": "transversais",
+      "sigla": "Frentes transversais",
+      "nome": "Frentes transversais"
+    }
+  ]
+}

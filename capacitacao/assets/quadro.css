@@ -1,0 +1,110 @@
+/* Quadro do Projeto (quadro.html). Só usa as variáveis de govhub.css; os blocos, kicker e botões vêm de
+   govhub.css e mapa.css. */
+.quadro{padding-top:32px}
+.quadro .voltar{margin-bottom:24px}
+
+/* ---------- Sub-abas (telas largas) e seletor (celular) ---------- */
+.q-abas{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--border-soft);margin-bottom:28px}
+.q-abas [role="tab"]{background:none;border:none;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 16px;
+    font-size:15px;font-weight:700;color:var(--text-muted);cursor:pointer;border-radius:var(--radius-sm) var(--radius-sm) 0 0}
+.q-abas [role="tab"]:hover{color:var(--dark-navy);background:#fff}
+.q-abas [role="tab"][aria-selected="true"]{color:var(--dark-navy);border-bottom-color:var(--primary-purple)}
+.q-seletor{display:none;margin-bottom:24px}
+.q-seletor label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--purple-700);margin-bottom:6px}
+.q-seletor select{width:100%;font:inherit;font-size:15px;font-weight:700;color:var(--dark-navy);background:#fff;
+    border:1.5px solid var(--text-muted);border-radius:var(--radius-md);padding:10px 12px}
+@media(max-width:700px){
+  .q-abas{display:none}
+  .q-seletor{display:block}
+}
+
+.q-painel:focus{outline:none}
+.q-cab{margin-bottom:18px}
+.q-cab .bloco-titulo{max-width:none;font-size:clamp(24px,3vw,34px)}
+.q-aviso{background:#fff;border-left:4px solid var(--accent-rose);border-radius:var(--radius-sm);padding:12px 16px;
+    font-size:14px;margin:0 0 28px;box-shadow:var(--shadow-md)}
+.q-aviso strong{color:var(--dark-navy)}
+.q-vazio{color:var(--text-muted);font-size:14px;margin:0}
+
+.q-agora h2,.q-linha h2{font-size:20px;color:var(--dark-navy);margin-bottom:14px}
+
+/* ---------- Onde estamos agora ---------- */
+.q-agora{margin-bottom:44px}
+.q-agora-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.q-agora-grade{grid-template-columns:minmax(0,1fr)}}
+.q-cartao{background:#fff;border-radius:var(--radius-md);box-shadow:var(--shadow-md);padding:20px}
+.q-rotulo{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--purple-700);margin:0 0 8px}
+.q-valor{font-size:26px;font-weight:800;color:var(--dark-navy);letter-spacing:-.02em;margin:0 0 12px;line-height:1.15}
+.q-valor span{font-size:16px;font-weight:600;color:var(--text-body);letter-spacing:0}
+.q-fases{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.q-fases li{flex:1;height:8px;border-radius:999px;background:var(--border-soft)}
+.q-fases li.feita{background:var(--primary-purple)}
+.q-fases li.atual{background:var(--accent-rose)}
+.q-proximos{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
+
+/* ---------- Linha do tempo em kanban ---------- */
+.q-dica{font-size:14px;color:var(--text-muted);margin:-6px 0 14px}
+.q-kanban{display:flex;gap:16px;list-style:none;margin:0;padding:4px 4px 16px;overflow-x:auto;scroll-snap-type:x proximity;
+    -webkit-overflow-scrolling:touch}
+.q-kanban:focus-visible{outline:3px solid var(--purple-700);outline-offset:2px;border-radius:var(--radius-md)}
+.q-coluna{flex:0 0 280px;scroll-snap-align:start;background:#fff;border-radius:var(--radius-md);padding:14px;
+    box-shadow:0 0 0 1.5px var(--border-soft) inset;align-self:flex-start}
+.q-coluna.q-proximo{background:var(--bg-soft);box-shadow:0 0 0 1.5px var(--primary-purple) inset}
+.q-coluna h3{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;color:var(--dark-navy);
+    letter-spacing:0;margin-bottom:12px}
+.q-conta{font-size:12px;font-weight:800;background:var(--border-soft);color:var(--dark-navy);border-radius:999px;padding:2px 9px}
+.q-cards{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(max-width:700px){.q-coluna{flex-basis:82vw}}
+
+.q-card{background:#fff;border-radius:var(--radius-sm);box-shadow:var(--shadow-md)}
+.q-card summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding:12px 14px}
+.q-card summary::-webkit-details-marker{display:none}
+.q-card summary:hover{background:var(--bg-soft);border-radius:var(--radius-sm)}
+.q-card-titulo{font-size:14.5px;font-weight:700;color:var(--text-strong);line-height:1.3}
+.q-abrir{grid-row:1 / span 2;grid-column:2;color:var(--purple-700);display:flex;align-items:flex-start}
+.q-abrir svg{width:18px;height:18px;transition:transform .2s}
+.q-card[open] .q-abrir svg{transform:rotate(180deg)}
+.q-tipo{justify-self:start;font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--purple-700);
+    background:var(--bg-soft);border-radius:999px;padding:2px 8px}
+.q-card dl{margin:0;padding:0 14px 14px;display:grid;gap:10px;border-top:1px solid var(--bg-soft);padding-top:12px}
+.q-campo dt{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.q-campo dd{margin:2px 0 0;font-size:14px;color:var(--text-body)}
+.q-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.q-links a{color:var(--purple-700);font-weight:700;text-decoration:underline}
+.q-card-simples{display:grid;gap:6px;padding:12px 14px}
+
+/* ---------- Metas do plano de trabalho (TED) ---------- */
+.q-subtitulo{margin:10px 0 0;font-size:16px;color:var(--text-body);max-width:52em}
+.q-periodo{margin:6px 0 0;font-size:14px;font-weight:700;color:var(--purple-700)}
+.q-barra{position:relative;display:flex}
+.q-barra .progress-fill{flex:none}
+.q-barra-and{height:100%;background:var(--accent-rose);opacity:.55}
+.q-legenda{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px;font-size:13.5px}
+.q-legenda li{display:flex;align-items:center;gap:8px}
+.q-legenda i{width:10px;height:10px;border-radius:50%;flex:none;background:var(--border-soft)}
+.q-legenda .q-sit-concluida i{background:var(--primary-purple)}
+.q-legenda .q-sit-andamento i{background:var(--accent-rose);opacity:.55}
+.q-legenda .q-sit-a-confirmar i{background:#fff;box-shadow:0 0 0 1.5px var(--text-muted) inset}
+.q-ver-metas{margin-top:12px}
+
+.q-metas-sec{margin-bottom:44px}
+.q-metas-sec h2:focus{outline:none}
+.q-metas-lista{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.q-meta{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:#fff;
+    border-radius:var(--radius-md);box-shadow:var(--shadow-md);padding:14px 18px}
+.q-meta-num{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;
+    background:var(--bg-soft);color:var(--dark-navy)}
+.q-meta.q-sit-concluida .q-meta-num{background:var(--primary-purple);color:#fff}
+.q-meta-titulo{margin:0;font-size:15px;font-weight:700;color:var(--text-strong);line-height:1.35}
+.q-meta-info{margin:4px 0 0;font-size:13px;color:var(--text-muted)}
+.q-chip-concluida{background:var(--success-soft);color:var(--success-text)}
+.q-chip-andamento{background:var(--border-soft);color:var(--dark-navy)}
+.q-chip-nao-iniciada{background:#fff;color:var(--text-muted);box-shadow:0 0 0 1.3px var(--border-soft) inset}
+.q-chip-a-confirmar{background:var(--bg-soft);color:var(--purple-700);box-shadow:0 0 0 1.3px var(--border-soft) inset}
+@media(max-width:600px){
+  .q-meta{grid-template-columns:auto minmax(0,1fr);padding:14px}
+  .q-meta .chip{grid-column:2;justify-self:start}
+}
+.q-frentes{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.q-frentes li{background:#fff;color:var(--dark-navy);font-size:14px;font-weight:700;border-radius:999px;padding:6px 14px;
+    box-shadow:0 0 0 1.5px var(--border-soft) inset}

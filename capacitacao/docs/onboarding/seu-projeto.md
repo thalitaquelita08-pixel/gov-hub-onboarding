@@ -16,5 +16,12 @@ de referência dele.
 1. Leia a página do seu projeto no Notion: [Abrir os projetos](https://app.notion.com/p/bp-ccsl/Parcerias-2e830ee028a580979585eea017d6e358).
 2. Navegue pela pasta do seu projeto no [Drive](https://drive.google.com/drive/u/0/folders/1DOUyTLNXfkj27HjIKotOkBhdZtlpaCGH).
 3. Se você mexe com código e dados, abra os repositórios do projeto no [GitHub](https://github.com/GovHub-br).
+4. Veja em que momento o seu projeto está no Quadro do Projeto:
+   [Ipea](../../quadro.html?projeto=ipea) ·
+   [MIR](../../quadro.html?projeto=mir) ·
+   [Cidades](../../quadro.html?projeto=cidades) ·
+   [MinC](../../quadro.html?projeto=minc) ·
+   [MGI](../../quadro.html?projeto=mgi) ·
+   [Frentes transversais](../../quadro.html?projeto=transversais)
 
 Quando terminar, clique em **Concluir e avançar**.
